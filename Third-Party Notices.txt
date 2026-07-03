@@ -1,0 +1,32 @@
+THIRD-PARTY NOTICES
+===================
+
+The Waypoint Path System package (Runtime and Editor code) contains no third-party code or assets.
+
+The optional "Demo Scene" sample (Samples~/Demo) includes the following third-party art assets,
+used here for demonstration only:
+
+------------------------------------------------------------------------------------------------
+
+1. Kenney Prototype Kit (v1.0)
+   Models used as placeholder level/prop geometry in the demo scene.
+   Created and distributed by Kenney — https://www.kenney.nl
+   License: Creative Commons Zero (CC0 1.0 Universal / Public Domain Dedication)
+   https://creativecommons.org/publicdomain/zero/1.0/
+   Full license text: Samples~/Demo/kenney_prototype-kit/License.txt
+
+2. Kenney Prototype Textures (v1.0)
+   Textures used on the demo placeholder geometry.
+   Created and distributed by Kenney — https://www.kenney.nl
+   License: Creative Commons Zero (CC0 1.0 Universal / Public Domain Dedication)
+   https://creativecommons.org/publicdomain/zero/1.0/
+   Full license text: Samples~/Demo/kenney_prototype-kit/kenney_prototype-textures/License.txt
+
+------------------------------------------------------------------------------------------------
+
+CC0 places this content in the public domain: it may be used for personal, educational, and
+commercial purposes with no attribution requirement. Crediting "Kenney" or "www.kenney.nl" is
+appreciated but not required.
+
+These assets are bundled only within the importable Demo Scene sample and are not part of the core
+Waypoint Path System runtime.

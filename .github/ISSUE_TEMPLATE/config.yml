@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & Discussions
+    url: ../../discussions
+    about: Ask setup questions, get help, or share what you built. Not a bug? Start here.
+  - name: 📧 Email the author
+    url: mailto:wahibpop@gmail.com
+    about: Prefer email? Reach out directly for anything that doesn't fit an issue.
